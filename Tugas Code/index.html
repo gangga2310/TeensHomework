@@ -4,18 +4,119 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My JS Tasks</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+
+    p {
+      font-weight: bold;
+    }
+
+    /* Kontainer tombol */
+    .button-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+      max-width: 600px;
+    }
+
+    button {
+      padding: 8px;
+      font-size: 14px;
+      cursor: pointer;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      background-color: #f3f3f3;
+      transition: background-color 0.2s;
+    }
+
+    button:hover {
+      background-color: #e0e0e0;
+    }
+
+    hr {
+      margin: 20px 0;
+    }
+
+    #output {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
   <p>Pilih tugas yang ingin dijalankan:</p>
 
-  <button onclick="runTask1()">Run Task 1</button>
-  <button onclick="runTask2()">Run Task 2</button>
-  <button onclick="runTask3()">Run Task 3</button>
+  <div class="button-container">
+    <button onclick="runTask1()">Run Task 1</button>
+    <button onclick="runTask2()">Run Task 2</button>
+    <button onclick="runTask3()">Run Task 3</button>
+    <button onclick="runTask4()">Run Task 4</button>
+    <button onclick="runTask5()">Run Task 5</button>
+    <button onclick="runTask6()">Run Task 6</button>
+    <button onclick="runTask7()">Run Task 7</button>
+    <button onclick="runTask8()">Run Task 8</button>
+    <button onclick="runTask9()">Run Task 9</button>
+    <button onclick="runTask10()">Run Task 10</button>
+  </div>
+
+  <hr>
+
+  <div class="button-container">
+    <button onclick="runTask11()">Run Task 11</button>
+    <button onclick="runTask12()">Run Task 12</button>
+    <button onclick="runTask13()">Run Task 13</button>
+    <button onclick="runTask14()">Run Task 14</button>
+    <button onclick="runTask15()">Run Task 15</button>
+    <button onclick="runTask16()">Run Task 16</button>
+    <button onclick="runTask17()">Run Task 17</button>
+    <button onclick="runTask18()">Run Task 18</button>
+    <button onclick="runTask19()">Run Task 19</button>
+    <button onclick="runTask20()">Run Task 20</button>
+    <button onclick="runTask21()">Run Task 21</button>
+    <button onclick="runExamCoding()">Run Exam Coding</button>
+  </div>
+
+  <div id="food-container" style="display: none;">
+    <hr>
+    <h1>Food Recommendation System</h1>
+    <button onclick="rice()">Rice Dish</button>
+    <button onclick="noodle()">Noodle Dish</button>
+  </div>
+
+  <div id="math-container" style="display: none;">
+    <hr>
+    <h1>Math Geometry Solver</h1>
+    <button onclick="rectangle()">Rectangle</button>
+    <button onclick="square()">Square</button>
+  </div>  
 
   <div id="output"></div>
 
+  <!-- Script Task 1–20 -->
   <script src="Task1.js"></script>
   <script src="Task2.js"></script>
   <script src="Task3.js"></script>
+  <script src="Task4.js"></script>
+  <script src="Task5.js"></script>
+  <script src="Task6.js"></script>
+  <script src="Task7.js"></script>
+  <script src="Task8.js"></script>
+  <script src="Task9.js"></script>
+  <script src="Task10.js"></script>
+  <script src="Task11.js"></script>
+  <script src="Task12.js"></script>
+  <script src="Task13.js"></script>
+  <script src="Task14.js"></script>
+  <script src="Task15.js"></script>
+  <script src="Task16.js"></script>
+  <script src="Task17.js"></script>
+  <script src="Task18.js"></script>
+  <script src="Task19.js"></script>
+  <script src="Task20.js"></script>
+  <script src="Task21.js"></script>
+  <script src="ExamCoding.js"></script>
 </body>
 </html>
